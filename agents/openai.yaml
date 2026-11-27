@@ -1,0 +1,4 @@
+interface:
+  display_name: "摩托车视频制作"
+  short_description: "从摩托车稿件或本人录音开始，逐句配高清实拍、双语字幕和声浪，预览后交成片与封面"
+  default_prompt: "用 $motorcycle-narration-video 按我们的摩托车视频制作流程，把这期文稿做成可播放的预览。"
